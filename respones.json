@@ -1,0 +1,211 @@
+[
+  {
+    "description": "Share JSON format output from Green Step AI API for task creation planning",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11851,
+        "task_number": 103811
+      }
+    }
+  },
+  {
+    "description": "Coordinate extraction of meeting insights such as attendance, meeting duration, and action items for dashboard integration",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11852,
+        "task_number": 103812
+      }
+    }
+  },
+  {
+    "description": "Explore handling incremental call log data uploads (last 20 calls out of 20,000) and demonstrate upload functionality",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11853,
+        "task_number": 103813
+      }
+    }
+  },
+  {
+    "description": "Assist Karthik and team in switching to Green Step domain and obtaining session IDs for data push",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11854,
+        "task_number": 103814
+      }
+    }
+  },
+  {
+    "description": "Collaborate with Aswathi on task overdue and escalation metrics starting next week",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11855,
+        "task_number": 103815
+      }
+    }
+  },
+  {
+    "description": "Share Time Management Dashboard created for Dinesh and incorporate feedback on task duration, due/completion dates, and icons",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11856,
+        "task_number": 103816
+      }
+    }
+  },
+  {
+    "description": "Create a dashboard for top five career skills trends per year for all colleges with filter by college functionality",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11857,
+        "task_number": 103817
+      }
+    }
+  },
+  {
+    "description": "Continue bug fixes and optimization efforts for Practice Log and Time Management Coach; deploy stable builds to production after testing",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11858,
+        "task_number": 103818
+      }
+    }
+  },
+  {
+    "description": "Develop and deploy focus mode session tracking and integrate time spent data into dashboards",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11859,
+        "task_number": 103819
+      }
+    }
+  },
+  {
+    "description": "Implement intuitive UI features such as edit task icons near tag icons, ensuring better user experience",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11860,
+        "task_number": 103820
+      }
+    }
+  },
+  {
+    "description": "Provide coaching and quality assurance oversight to junior team members, monitor workload balancing, and refine project planning processes",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11861,
+        "task_number": 103821
+      }
+    }
+  },
+  {
+    "description": "Lead prioritization of customer support work with proper tracking and support pricing models drafting",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11862,
+        "task_number": 103822
+      }
+    }
+  },
+  {
+    "description": "Oversee overdue project completions, prioritize client project resource allocation, and support PayPal integration work",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11863,
+        "task_number": 103823
+      }
+    }
+  },
+  {
+    "description": "Work with sales team on pricing strategy, sales pipeline clarity, and revenue targets",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11864,
+        "task_number": 103824
+      }
+    }
+  },
+  {
+    "description": "Explore and master Smartsheet project management templates and timeline views with color coding",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11865,
+        "task_number": 103825
+      }
+    }
+  },
+  {
+    "description": "Begin compiling and reporting metrics for overdue and escalated tasks dashboards starting next week",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11866,
+        "task_number": 103826
+      }
+    }
+  },
+  {
+    "description": "Coordinate with client Sunil and team on website project delivery timelines and resource planning",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11867,
+        "task_number": 103827
+      }
+    }
+  },
+  {
+    "description": "Collect biometric attendance data samples from client, evaluate ERP integration, and prepare proof of concept dashboards",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11868,
+        "task_number": 103828
+      }
+    }
+  },
+  {
+    "description": "Assist in recruitment for AI/ML junior resources based on job descriptions",
+    "response": {
+      "success": "Yes",
+      "data": {
+        "type": "task",
+        "task_id": 11869,
+        "task_number": 103829
+      }
+    }
+  }
+]
